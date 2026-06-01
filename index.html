@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio Amelia</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial;
+}
+
+body{
+  background:#667892;
+  color:white;
+}
+
+/* NAVBAR */
+nav{
+  background:#5d6d85;
+  padding:20px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+}
+
+.menu{
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap;
+}
+
+.menu button{
+  padding:10px 20px;
+  border:none;
+  border-radius:20px;
+  background:#8397b3;
+  color:white;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.menu button:hover{
+  background:white;
+  color:#333;
+}
+
+/* CONTAINER */
+.container{
+  padding:40px;
+}
+
+/* PAGE */
+.page{
+  display:none;
+}
+
+.page.active{
+  display:block;
+}
+
+/* CARD */
+.card{
+  background:#8ea2c2;
+  padding:30px;
+  border-radius:25px;
+  max-width:800px;
+  margin:auto;
+}
+
+/* HOME */
+.home-card{
+  display:flex;
+  align-items:center;
+  gap:30px;
+  flex-wrap:wrap;
+}
+
+.home-card img{
+  width:150px;
+  border-radius:50%;
+}
+
+/* INFO */
+.info{
+  background:#6f8099;
+  padding:15px;
+  border-radius:20px;
+  margin:15px 0;
+}
+
+/* SKILL */
+ul{
+  margin-top:20px;
+  line-height:2;
+}
+
+/* SOSMED */
+.sosmed{
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  flex-wrap:wrap;
+}
+
+.box{
+  width:180px;
+  height:180px;
+  background:#6f8099;
+  border-radius:20px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-decoration:none;
+  color:white;
+  transition:0.3s;
+}
+
+.box:hover{
+  transform:translateY(-10px);
+  background:white;
+  color:#333;
+}
+
+.box i{
+  font-size:50px;
+  margin-bottom:15px;
+}
+
+/* SERTIFIKAT */
+.certificate-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:20px;
+  margin-top:20px;
+}
+
+.certificate-box{
+  background:white;
+  border-radius:12px;
+  overflow:hidden;
+  box-shadow:0 4px 10px rgba(0,0,0,0.15);
+  transition:0.3s;
+  cursor:pointer;
+}
+
+.certificate-box:hover{
+  transform:translateY(-5px);
+}
+
+.certificate-box img{
+  width:100%;
+  height:220px;
+  object-fit:cover;
+  display:block;
+}
+
+/* Responsive */
+@media(max-width:768px){
+
+  .home-card{
+    flex-direction:column;
+    text-align:center;
+  }
+
+  .certificate-grid{
+    grid-template-columns:repeat(2,1fr);
+  }
+
+}
+
+@media(max-width:480px){
+
+  .certificate-grid{
+    grid-template-columns:1fr;
+  }
+
+  .container{
+    padding:20px;
+  }
+
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <h1>PORTOFOLIO</h1>
+
+  <div class="menu">
+    <button onclick="showPage('home')">HOME</button>
+    <button onclick="showPage('data')">DATA DIRI</button>
+    <button onclick="showPage('skill')">SKILL</button>
+    <button onclick="showPage('project')">PROJECT</button>
+    <button onclick="showPage('sertifikat')">SERTIFIKAT</button>
+    <button onclick="showPage('kontak')">KONTAK</button>
+  </div>
+</nav>
+
+<div class="container">
+
+  <!-- HOME -->
+  <div id="home" class="page active">
+
+    <div class="card home-card">
+
+      <img src="amel.jpeg" alt="Amelia">
+
+      <div class="text">
+        <h2>HAI SEMUANYA!!</h2>
+
+        <p>
+          Saya adalah siswa SMKN 1 Nglegok jurusan Teknik Komputer dan Jaringan (TKJ).
+          Saya memiliki minat dan dasar keterampilan dalam bidang jaringan komputer.
+          Selama di sekolah, saya telah mempelajari konfigurasi jaringan dan penggunaan
+          software pendukung seperti Cisco Packet Tracer.
+
+          Saya memiliki semangat belajar yang tinggi, mampu bekerja dalam tim,
+          dan siap untuk menambah pengalaman melalui praktik kerja maupun kegiatan industri.
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- DATA -->
+  <div id="data" class="page">
+
+    <div class="card">
+
+      <h2>DATA DIRI</h2>
+
+      <div class="info">Nama : Rosa Amelia Putri</div>
+      <div class="info">Alamat : Blitar, Talun, Pasirharjo</div>
+      <div class="info">Tanggal Lahir : 13 Maret 2009</div>
+      <div class="info">Status : Pelajar</div>
+
+    </div>
+
+  </div>
+
+  <!-- SKILL -->
+  <div id="skill" class="page">
+
+    <div class="card">
+
+      <h2>SKILL</h2>
+
+      <ul>
+        <li>Instalasi dan jaringan LAN & WLAN</li>
+        <li>Subnetting dan pengaturan IP Address</li>
+        <li>Konfigurasi Dasar Mikrotik (DHCP, NAT, Firewall, QoS)</li>
+        <li>HTML & CSS Dasar</li>
+        <li>Menggunakan Cisco Packet Tracer untuk simulasi jaringan</li>
+      </ul>
+
+    </div>
+
+  </div>
+
+  <!-- PROJECT -->
+  <div id="project" class="page">
+
+    <div class="card">
+
+      <h2>PROJECT</h2>
+
+      <p>Website Sistem Informasi Industri untuk pendataan barang di perusahaan</p>
+      <br>
+
+      <p><b>Teknologi:</b> HTML, CSS, PHP, MySQL</p>
+      <br>
+
+      <p><b>Fitur:</b> Login Admin, Input Data Barang, dan Laporan Data</p>
+      <br>
+
+      <p><b>Hasil:</b> Website digunakan sebagai simulasi sistem inventaris di industri.</p>
+
+    </div>
+
+  </div>
+
+  <!-- SERTIFIKAT -->
+  <div id="sertifikat" class="page">
+
+    <div class="card">
+
+      <h2>SERTIFIKAT</h2>
+
+      <div class="certificate-grid">
+
+        <div class="certificate-box"><img src="set 1.jpeg"></div>
+        <div class="certificate-box"><img src="set 2.jpeg"></div>
+        <div class="certificate-box"><img src="set 3.jpeg"></div>
+        <div class="certificate-box"><img src="set 4.jpeg"></div>
+        <div class="certificate-box"><img src="set 5.jpeg"></div>
+        <div class="certificate-box"><img src="set 6.jpeg"></div>
+        <div class="certificate-box"><img src="set 7.jpeg"></div>
+        <div class="certificate-box"><img src="set 8.jpeg"></div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- KONTAK -->
+  <div id="kontak" class="page">
+
+    <div class="card sosmed">
+
+      <a href="https://www.instagram.com/rosaameliaputri__?igsh=MTdzNWV2djZ0bjRkeA==" class="box" target="_blank">
+        <i class="fab fa-instagram"></i>
+        <h3>Instagram</h3>
+      </a>
+
+      <a href="https://wa.me/qr/AJ2YYTE3NUYEM1" class="box" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+        <h3>WhatsApp</h3>
+      </a>
+
+      <a href="https://github.com/rosaameliaptri2927-cyber/webamelianew" class="box" target="_blank">
+        <i class="fab fa-github"></i>
+        <h3>Github</h3>
+      </a>
+
+    </div>
+
+  </div>
+
+</div>
+
+<script>
+function showPage(pageId){
+
+  const pages = document.querySelectorAll('.page');
+
+  pages.forEach(page => {
+    page.classList.remove('active');
+  });
+
+  document.getElementById(pageId).classList.add('active');
+}
+</script>
+
+</body>
+</html>
